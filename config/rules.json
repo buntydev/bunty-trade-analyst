@@ -1,0 +1,22 @@
+{
+  "minConfluence": 75,
+  "minAgreeingTimeframes": 3,
+  "fallbackMinConfluence": 75,
+  "fallbackMaxAtr": 1,
+  "stopBufferAtr": 0.25,
+  "minNetRR": 2,
+  "riskPct": 1.5,
+  "riskCapPct": 5,
+  "maxOpenSignals": 2,
+  "liqMultiple": 2,
+  "extremeFunding": 0.0001,
+  "fundingBlackoutMinutes": 15,
+  "newsBlackout": false,
+  "coolOffAfterLosses": 2,
+  "dailyMaxLossPct": 6,
+  "minPrice": 0.01,
+  "equity": 1000,
+  "consecutiveLosses": 0,
+  "todayPnlPct": 0,
+  "todayKey": "2026-11-30"
+}
